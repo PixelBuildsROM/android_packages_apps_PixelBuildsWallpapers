@@ -63,6 +63,367 @@
             src="@drawable/obsidian_vortex"
             title="@string/wallpaper_obsidian_vortex"
             subtitle1="@string/author_1" />
+
+    </category>
+
+    <category id="space" title="@string/category_space" featured="space_strange_landscape_1">
+
+        <static-wallpaper
+            id="space_as_seen_from_mars_1"
+            src="@drawable/space_as_seen_from_mars_1"
+            title="@string/wallpaper_space_as_seen_from_mars_1"
+            subtitle1="@string/author_infinitum" />
+
+        <static-wallpaper
+            id="space_blue_giant_1"
+            src="@drawable/space_blue_giant_1"
+            title="@string/wallpaper_space_blue_giant_1"
+            subtitle1="@string/author_infinitum" />
+
+        <static-wallpaper
+            id="space_strange_solar_planets_1"
+            src="@drawable/space_strange_solar_planets_1"
+            title="@string/wallpaper_space_strange_solar_planets_1"
+            subtitle1="@string/author_infinitum" />
+
+        <static-wallpaper
+            id="space_strange_landscape_1"
+            src="@drawable/space_strange_landscape_1"
+            title="@string/wallpaper_space_strange_landscape_1"
+            subtitle1="@string/author_infinitum" />
+
+        <static-wallpaper
+            id="space_unknown_planet_1"
+            src="@drawable/space_unknown_planet_1"
+            title="@string/wallpaper_space_unknown_planet_1"
+            subtitle1="@string/author_infinitum" />
+
+        <static-wallpaper
+            id="space_warp_speed_1"
+            src="@drawable/space_warp_speed_1"
+            title="@string/wallpaper_space_warp_speed_1"
+            subtitle1="@string/author_infinitum" />
+
+    </category>
+
+    <category id="strange_dimension" title="@string/category_strange_dimension" featured="strange_dimension_strange_ocean_1">
+
+        <static-wallpaper
+            id="strange_dimension_vortex_1"
+            src="@drawable/strange_dimension_vortex_1"
+            title="@string/wallpaper_strange_dimension_vortex_1"
+            subtitle1="@string/author_infinitum" />
+
+        <static-wallpaper
+            id="strange_dimension_vortex_2"
+            src="@drawable/strange_dimension_vortex_2"
+            title="@string/wallpaper_strange_dimension_vortex_2"
+            subtitle1="@string/author_infinitum" />
+
+        <static-wallpaper
+            id="strange_dimension_vortex_3"
+            src="@drawable/strange_dimension_vortex_3"
+            title="@string/wallpaper_strange_dimension_vortex_3"
+            subtitle1="@string/author_infinitum" />
+
+        <static-wallpaper
+            id="strange_dimension_vortex_4"
+            src="@drawable/strange_dimension_vortex_4"
+            title="@string/wallpaper_strange_dimension_vortex_4"
+            subtitle1="@string/author_infinitum" />
+
+        <static-wallpaper
+            id="strange_dimension_fractal_5"
+            src="@drawable/strange_dimension_fractal_5"
+            title="@string/wallpaper_strange_dimension_fractal_5"
+            subtitle1="@string/author_infinitum" />
+
+        <static-wallpaper
+            id="strange_dimension_fractal_4"
+            src="@drawable/strange_dimension_fractal_4"
+            title="@string/wallpaper_strange_dimension_fractal_4"
+            subtitle1="@string/author_infinitum" />
+
+        <static-wallpaper
+            id="strange_dimension_fractal_1"
+            src="@drawable/strange_dimension_fractal_1"
+            title="@string/wallpaper_strange_dimension_fractal_1"
+            subtitle1="@string/author_infinitum" />
+
+        <static-wallpaper
+            id="strange_dimension_fractal_2"
+            src="@drawable/strange_dimension_fractal_2"
+            title="@string/wallpaper_strange_dimension_fractal_2"
+            subtitle1="@string/author_infinitum" />
+
+        <static-wallpaper
+            id="strange_dimension_fractal_3"
+            src="@drawable/strange_dimension_fractal_3"
+            title="@string/wallpaper_strange_dimension_fractal_3"
+            subtitle1="@string/author_infinitum" />
+
+        <static-wallpaper
+            id="strange_dimension_warped_1"
+            src="@drawable/strange_dimension_warped_1"
+            title="@string/wallpaper_strange_dimension_warped_1"
+            subtitle1="@string/author_infinitum" />
+
+        <static-wallpaper
+            id="strange_dimension_warped_2"
+            src="@drawable/strange_dimension_warped_2"
+            title="@string/wallpaper_strange_dimension_warped_2"
+            subtitle1="@string/author_infinitum" />
+
+        <static-wallpaper
+            id="strange_dimension_warped_7"
+            src="@drawable/strange_dimension_warped_7"
+            title="@string/wallpaper_strange_dimension_warped_7"
+            subtitle1="@string/author_infinitum" />
+
+        <static-wallpaper
+            id="strange_dimension_warped_3"
+            src="@drawable/strange_dimension_warped_3"
+            title="@string/wallpaper_strange_dimension_warped_3"
+            subtitle1="@string/author_infinitum" />
+
+        <static-wallpaper
+            id="strange_dimension_warped_4"
+            src="@drawable/strange_dimension_warped_4"
+            title="@string/wallpaper_strange_dimension_warped_4"
+            subtitle1="@string/author_infinitum" />
+
+        <static-wallpaper
+            id="strange_dimension_warped_5"
+            src="@drawable/strange_dimension_warped_5"
+            title="@string/wallpaper_strange_dimension_warped_5"
+            subtitle1="@string/author_infinitum" />
+
+        <static-wallpaper
+            id="strange_dimension_warped_6"
+            src="@drawable/strange_dimension_warped_6"
+            title="@string/wallpaper_strange_dimension_warped_6"
+            subtitle1="@string/author_infinitum" />
+
+        <static-wallpaper
+            id="strange_dimension_hint_of_purple_1"
+            src="@drawable/strange_dimension_hint_of_purple_1"
+            title="@string/wallpaper_strange_dimension_hint_of_purple_1"
+            subtitle1="@string/author_infinitum" />
+
+        <static-wallpaper
+            id="strange_dimension_bits_of_red_1"
+            src="@drawable/strange_dimension_bits_of_red_1"
+            title="@string/wallpaper_strange_dimension_bits_of_red_1"
+            subtitle1="@string/author_infinitum" />
+
+        <static-wallpaper
+            id="strange_dimension_fiber_wave_1"
+            src="@drawable/strange_dimension_fiber_wave_1"
+            title="@string/wallpaper_strange_dimension_fiber_wave_1"
+            subtitle1="@string/author_infinitum" />
+
+        <static-wallpaper
+            id="strange_dimension_stone_1"
+            src="@drawable/strange_dimension_stone_1"
+            title="@string/wallpaper_strange_dimension_stone_1"
+            subtitle1="@string/author_infinitum" />
+
+        <static-wallpaper
+            id="strange_dimension_strange_ocean_1"
+            src="@drawable/strange_dimension_strange_ocean_1"
+            title="@string/wallpaper_strange_dimension_strange_ocean_1"
+            subtitle1="@string/author_infinitum" />
+
+    </category>
+
+    <category id="unsplash" title="@string/category_unsplash" featured="unsplash_water_stars_bAcR26qMPnY">
+
+        <static-wallpaper
+            id="unsplash_water_stars_bAcR26qMPnY"
+            src="@drawable/unsplash_water_stars_bAcR26qMPnY"
+            title="@string/wallpaper_unsplash_water_stars_bAcR26qMPnY"
+            subtitle1="@string/author_vincent_ledvina"
+            actionUrl="@string/url_unsplash_water_stars_bAcR26qMPnY" />
+
+        <static-wallpaper
+            id="unsplash_night_mountain_6dqCCs0vCcU"
+            src="@drawable/unsplash_night_mountain_6dqCCs0vCcU"
+            title="@string/wallpaper_unsplash_night_mountain_6dqCCs0vCcU"
+            subtitle1="@string/author_samuel_ferrara"
+            actionUrl="@string/url_unsplash_night_mountain_6dqCCs0vCcU" />
+
+        <static-wallpaper
+            id="unsplash_cloudy_mountain_urabtxT2xPY"
+            src="@drawable/unsplash_cloudy_mountain_urabtxT2xPY"
+            title="@string/wallpaper_unsplash_cloudy_mountain_urabtxT2xPY"
+            subtitle1="@string/author_colin_lloyd"
+            actionUrl="@string/url_unsplash_cloudy_mountain_urabtxT2xPY" />
+
+        <static-wallpaper
+            id="unsplash_twilight_mountain_mt9TrXpGQjo"
+            src="@drawable/unsplash_twilight_mountain_mt9TrXpGQjo"
+            title="@string/wallpaper_unsplash_twilight_mountain_mt9TrXpGQjo"
+            subtitle1="@string/author_marek_piwnicki"
+            actionUrl="@string/url_unsplash_twilight_mountain_mt9TrXpGQjo" />
+
+        <static-wallpaper
+            id="unsplash_jungle_waterfall_ZfdwcbRyxHk"
+            src="@drawable/unsplash_jungle_waterfall_ZfdwcbRyxHk"
+            title="@string/wallpaper_unsplash_jungle_waterfall_ZfdwcbRyxHk"
+            subtitle1="@string/author_ines_alvarez_fdez"
+            actionUrl="@string/url_unsplash_jungle_waterfall_ZfdwcbRyxHk" />
+
+        <static-wallpaper
+            id="unsplash_aurora_lights_CgoRzWX4CDg"
+            src="@drawable/unsplash_aurora_lights_CgoRzWX4CDg"
+            title="@string/wallpaper_unsplash_aurora_lights_CgoRzWX4CDg"
+            subtitle1="@string/author_benjamin_suter"
+            actionUrl="@string/url_unsplash_aurora_lights_CgoRzWX4CDg" />
+
+        <static-wallpaper
+            id="unsplash_warm_jellyfish_NAP14GEjvh8"
+            src="@drawable/unsplash_warm_jellyfish_NAP14GEjvh8"
+            title="@string/wallpaper_unsplash_warm_jellyfish_NAP14GEjvh8"
+            subtitle1="@string/author_zetong_li"
+            actionUrl="@string/url_unsplash_warm_jellyfish_NAP14GEjvh8" />
+
+        <static-wallpaper
+            id="unsplash_chinese_lantern_SEOhJImTmIA"
+            src="@drawable/unsplash_chinese_lantern_SEOhJImTmIA"
+            title="@string/wallpaper_unsplash_chinese_lantern_SEOhJImTmIA"
+            subtitle1="@string/author_samuel_ferrara"
+            actionUrl="@string/url_unsplash_chinese_lantern_SEOhJImTmIA" />
+
+        <static-wallpaper
+            id="unsplash_pastel_plant_BaDjCICkyag"
+            src="@drawable/unsplash_pastel_plant_BaDjCICkyag"
+            title="@string/wallpaper_unsplash_pastel_plant_BaDjCICkyag"
+            subtitle1="@string/author_sixteen_miles_out"
+            actionUrl="@string/url_unsplash_pastel_plant_BaDjCICkyag" />
+
+        <static-wallpaper
+            id="unsplash_paint_splash_O_KKGafRBMk"
+            src="@drawable/unsplash_paint_splash_O_KKGafRBMk"
+            title="@string/wallpaper_unsplash_paint_splash_O_KKGafRBMk"
+            subtitle1="@string/author_pawel_czerwinski"
+            actionUrl="@string/url_unsplash_paint_splash_O_KKGafRBMk" />
+
+    </category>
+
+    <category id="elementary" title="@string/category_elementary" featured="elementary_odin_1">
+
+        <static-wallpaper
+            id="elementary_ashim_dsilva_1"
+            src="@drawable/elementary_ashim_dsilva_1"
+            title="@string/wallpaper_elementary_ashim_dsilva_1"
+            subtitle1="@string/author_ashim_dsilva"
+            actionUrl="@string/url_elementary_ashim_dsilva_1" />
+
+        <static-wallpaper
+            id="elementary_canazei_granite_ridges_1"
+            src="@drawable/elementary_canazei_granite_ridges_1"
+            title="@string/wallpaper_elementary_canazei_granite_ridges_1"
+            subtitle1="@string/author_benjamin_voros"
+            actionUrl="@string/url_elementary_canazei_granite_ridges_1" />
+
+        <static-wallpaper
+            id="elementary_jonas_nilsson_lee_1"
+            src="@drawable/elementary_jonas_nilsson_lee_1"
+            title="@string/wallpaper_elementary_jonas_nilsson_lee_1"
+            subtitle1="@string/author_jonas_nilsson_lee"
+            actionUrl="@string/url_elementary_jonas_nilsson_lee_1" />
+
+        <static-wallpaper
+            id="elementary_julia_craice_1"
+            src="@drawable/elementary_julia_craice_1"
+            title="@string/wallpaper_elementary_julia_craice_1"
+            subtitle1="@string/author_julia_craice"
+            actionUrl="@string/url_elementary_julia_craice_1" />
+
+        <static-wallpaper
+            id="elementary_leigh_kendell_581_1"
+            src="@drawable/elementary_leigh_kendell_581_1"
+            title="@string/wallpaper_elementary_leigh_kendell_581_1"
+            subtitle1="@string/author_leigh_kendell"
+            actionUrl="@string/url_elementary_leigh_kendell_581_1" />
+
+        <static-wallpaper
+            id="elementary_martin_adams_1"
+            src="@drawable/elementary_martin_adams_1"
+            title="@string/wallpaper_elementary_martin_adams_1"
+            subtitle1="@string/author_martin_adams"
+            actionUrl="@string/url_elementary_martin_adams_1" />
+
+        <static-wallpaper
+            id="elementary_morskie_oko_1"
+            src="@drawable/elementary_morskie_oko_1"
+            title="@string/wallpaper_elementary_morskie_oko_1"
+            subtitle1="@string/author_mykyta_martynenko"
+            actionUrl="@string/url_elementary_morskie_oko_1" />
+
+        <static-wallpaper
+            id="elementary_mr_lee_1"
+            src="@drawable/elementary_mr_lee_1"
+            title="@string/wallpaper_elementary_mr_lee_1"
+            subtitle1="@string/author_jackie_chine"
+            actionUrl="@string/url_elementary_mr_lee_1" />
+
+        <static-wallpaper
+            id="elementary_nattu_adnan_1"
+            src="@drawable/elementary_nattu_adnan_1"
+            title="@string/wallpaper_elementary_nattu_adnan_1"
+            subtitle1="@string/author_nattu_adnan"
+            actionUrl="@string/url_elementary_nattu_adnan_1" />
+
+        <static-wallpaper
+            id="elementary_odin_1"
+            src="@drawable/elementary_odin_1"
+            title="@string/wallpaper_elementary_odin_1"
+            subtitle1="@string/author_brendon_porter"
+            actionUrl="@string/url_elementary_odin_1" />
+
+        <static-wallpaper
+            id="elementary_odin_dark_1"
+            src="@drawable/elementary_odin_dark_1"
+            title="@string/wallpaper_elementary_odin_dark_1"
+            subtitle1="@string/author_brendon_porter"
+            actionUrl="@string/url_elementary_odin_dark_1" />
+
+        <static-wallpaper
+            id="elementary_photo_by_spacex_1"
+            src="@drawable/elementary_photo_by_spacex_1"
+            title="@string/wallpaper_elementary_photo_by_spacex_1"
+            subtitle1="@string/author_spacex"
+            actionUrl="@string/url_elementary_photo_by_spacex_1" />
+
+        <static-wallpaper
+            id="elementary_snow_capped_mountain_1"
+            src="@drawable/elementary_snow_capped_mountain_1"
+            title="@string/wallpaper_elementary_snow_capped_mountain_1"
+            subtitle1="@string/author_ian_beckley"
+            actionUrl="@string/url_elementary_snow_capped_mountain_1" />
+
+        <static-wallpaper
+            id="elementary_sunset_by_the_pier_1"
+            src="@drawable/elementary_sunset_by_the_pier_1"
+            title="@string/wallpaper_elementary_sunset_by_the_pier_1"
+            subtitle1="@string/author_paul_carmona"
+            actionUrl="@string/url_elementary_sunset_by_the_pier_1" />
+
+        <static-wallpaper
+            id="elementary_tj_holowaychuk_1"
+            src="@drawable/elementary_tj_holowaychuk_1"
+            title="@string/wallpaper_elementary_tj_holowaychuk_1"
+            subtitle1="@string/author_tj_holowaychuk"
+            actionUrl="@string/url_elementary_tj_holowaychuk_1" />
+
+        <static-wallpaper
+            id="elementary_viktor_forgacs_1"
+            src="@drawable/elementary_viktor_forgacs_1"
+            title="@string/wallpaper_elementary_viktor_forgacs_1"
+            subtitle1="@string/author_viktor_forgacs"
+            actionUrl="@string/url_elementary_viktor_forgacs_1" />
+
     </category>
 
 </resources>
