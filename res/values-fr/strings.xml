@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright (C) 2023 PixelBuildsRom
+     Licensed under the Apache License, Version 2.0 (the "License");
+     you may not use this file except in compliance with the License.
+     You may obtain a copy of the License at
+
+          http://www.apache.org/licenses/LICENSE-2.0
+
+     Unless required by applicable law or agreed to in writing, software
+     distributed under the License is distributed on an "AS IS" BASIS,
+     WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+     See the License for the specific language governing permissions and
+     limitations under the License.
+-->
+<resources>
+    <string name="app_name">Fonds d\'écran PixelBuilds</string>
+    <string name="pb_walls">PixelBuilds</string>
+    <string name="author_1">par Icarusap</string>
+    <string name="wallpaper_jade_tiles">Tuiles de Jade</string>
+    <string name="wallpaper_malachite_tiles">Tuiles Malachite</string>
+    <string name="wallpaper_pearl_tiles">Carreaux de Perle</string>
+    <string name="wallpaper_dark_tiles">Tuiles Sombres</string>
+    <string name="wallpaper_emerald_vortex">Vortex émeraude</string>
+    <string name="wallpaper_forest_vortex">Vortex de la Forêt</string>
+    <string name="wallpaper_porcelain_vortex">Vortex en porcelaine</string>
+    <string name="wallpaper_obsidian_vortex">Obsidian Vortex</string>
+    <string name="category_space">Espaces</string>
+    <string name="author_infinitum">par Infinitum</string>
+    <string name="wallpaper_space_as_seen_from_mars_1">Comme vu depuis Mars</string>
+    <string name="wallpaper_space_blue_giant_1">Géant bleu</string>
+    <string name="wallpaper_space_strange_solar_planets_1">Étranges planètes solaires</string>
+    <string name="wallpaper_space_strange_landscape_1">Paysage étrange</string>
+    <string name="wallpaper_space_unknown_planet_1">Planète inconnue</string>
+    <string name="wallpaper_space_warp_speed_1">Vitesse de déviation</string>
+    <string name="category_strange_dimension">Etrange Dimension</string>
+    <string name="wallpaper_strange_dimension_vortex_1">Vortex · Flat</string>
+    <string name="wallpaper_strange_dimension_vortex_2">Vortex · Fleur</string>
+    <string name="wallpaper_strange_dimension_vortex_3">Vortex · Portal</string>
+    <string name="wallpaper_strange_dimension_vortex_4">Vortex · Sun</string>
+    <string name="wallpaper_strange_dimension_fractal_5">Fractale · Bleu pourpre</string>
+    <string name="wallpaper_strange_dimension_fractal_4">Fractale · Catastrophe</string>
+    <string name="wallpaper_strange_dimension_fractal_1">Fractale · Hypnotique</string>
+    <string name="url_elementary_canazei_granite_ridges_1">https://unsplash.com/photos/yrwpJwDNSHE</string>
+    <string name="author_jonas_nilsson_lee">par Jonas Nilsson Lee</string>
+    <string name="wallpaper_elementary_jonas_nilsson_lee_1">Jonas Nilsson Lee</string>
+    <string name="url_elementary_jonas_nilsson_lee_1">https://unsplash.imgix.net/reserve/QGXfT1CkRpmvlwtPpgul_IMG_0558.jpg?q=75&amp;fm=jpg&amp;s=25c25f99c3faba09b92aacf40a9e9de5</string>
+    <string name="author_julia_craice">par Julia Craice</string>
+    <string name="wallpaper_elementary_julia_craice_1">Julia Craice</string>
+    <string name="url_elementary_julia_craice_1">https://unsplash.com/photos/jCHgHnRH4So</string>
+    <string name="author_leigh_kendell">par Leigh Kendell</string>
+    <string name="wallpaper_elementary_leigh_kendell_581_1">Leigh Kendell 581</string>
+    <string name="url_elementary_leigh_kendell_581_1">https://unsplash.com/photos/-So60UAgCtU</string>
+    <string name="author_martin_adams">par Martin Adams</string>
+    <string name="wallpaper_elementary_martin_adams_1">Martin Adams</string>
+    <string name="url_elementary_martin_adams_1">https://unsplash.com/photos/MpTdvXlAsVE</string>
+    <string name="author_mykyta_martynenko">par Mykyta Martynenko</string>
+    <string name="wallpaper_elementary_morskie_oko_1">Morskie Oko</string>
+    <string name="url_elementary_morskie_oko_1">https://unsplash.com/fr/photos/_1UF_3TlKcQ</string>
+    <string name="author_jackie_chine">par Jackie Chine</string>
+    <string name="wallpaper_elementary_mr_lee_1">Mr Lee</string>
+    <string name="url_elementary_mr_lee_1">https://unsplash.com/photos/v7r8kZStqFw</string>
+    <string name="author_nattu_adnan">par Nattu Adnan</string>
+    <string name="wallpaper_elementary_nattu_adnan_1">Nattu Adnan</string>
+    <string name="url_elementary_nattu_adnan_1">https://unsplash.com/photos/Ai2TRdvI6gM</string>
+    <string name="author_brendon_porter">par Brendon Porter</string>
+    <string name="wallpaper_elementary_odin_1">Odin</string>
+    <string name="url_elementary_odin_1">https://github.com/elementary/wallpapers</string>
+    <string name="wallpaper_elementary_odin_dark_1">Odin Dark</string>
+    <string name="url_elementary_odin_dark_1">https://github.com/elementary/wallpapers</string>
+    <string name="author_spacex">par SpaceX</string>
+    <string name="wallpaper_elementary_photo_by_spacex_1">Photo par SpaceX</string>
+    <string name="url_elementary_photo_by_spacex_1">https://unsplash.com/photos/VBNb52J8Trk</string>
+    <string name="author_ian_beckley">par Ian Beckley</string>
+    <string name="wallpaper_elementary_snow_capped_mountain_1">Montagnes enneigées</string>
+    <string name="url_elementary_snow_capped_mountain_1">https://www.pexels.com/photo/photo-of-snow-capped-mountain-under-blue-night-sky-2440024/</string>
+    <string name="author_paul_carmona">par Paul Carmona</string>
+    <string name="wallpaper_elementary_sunset_by_the_pier_1">Coucher de soleil par la jetée</string>
+    <string name="url_elementary_sunset_by_the_pier_1">https://unsplash.com/photos/ces8_Bo7bhQ</string>
+    <string name="author_tj_holowaychuk">par Tj Holowaychuk</string>
+    <string name="wallpaper_elementary_tj_holowaychuk_1">Tj Holowaychuk</string>
+    <string name="url_elementary_tj_holowaychuk_1">https://unsplash.com/photos/iGrsa9rL11o</string>
+    <string name="author_viktor_forgacs">par Viktor Forgacs</string>
+    <string name="wallpaper_elementary_viktor_forgacs_1">Forges Viktor</string>
+    <string name="url_elementary_viktor_forgacs_1">https://unsplash.com/photos/q8XSCZYh6D8</string>
+</resources>

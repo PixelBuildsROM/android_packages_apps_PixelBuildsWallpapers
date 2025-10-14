@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright (C) 2023 PixelBuildsRom
+     Licensed under the Apache License, Version 2.0 (the "License");
+     you may not use this file except in compliance with the License.
+     You may obtain a copy of the License at
+
+          http://www.apache.org/licenses/LICENSE-2.0
+
+     Unless required by applicable law or agreed to in writing, software
+     distributed under the License is distributed on an "AS IS" BASIS,
+     WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+     See the License for the specific language governing permissions and
+     limitations under the License.
+-->
+<resources>
+    <string name="wallpaper_strange_dimension_bits_of_red_1">Bits van Rood</string>
+    <string name="wallpaper_strange_dimension_fiber_wave_1">Vezel Golf</string>
+    <string name="wallpaper_strange_dimension_stone_1">Steen</string>
+    <string name="wallpaper_strange_dimension_strange_ocean_1">Vreemde Oceaan</string>
+    <string name="category_unsplash">Unsplash</string>
+    <string name="author_vincent_ledvina">door Vincent Ledvina</string>
+    <string name="wallpaper_unsplash_water_stars_bAcR26qMPnY">Water Sterren</string>
+    <string name="url_unsplash_water_stars_bAcR26qMPnY">https://unsplash.com/fotos/bAcR26qMPnY</string>
+    <string name="author_samuel_ferrara">door Samuel Ferrara</string>
+    <string name="wallpaper_unsplash_night_mountain_6dqCCs0vCcU">Nachtberg</string>
+    <string name="url_unsplash_night_mountain_6dqCCs0vCcU">https://unsplash.com/fotos/6dqCCs0vCcU</string>
+    <string name="author_colin_lloyd">door Colin Lloyd</string>
+    <string name="wallpaper_unsplash_cloudy_mountain_urabtxT2xPY">Wolken Berg</string>
+    <string name="url_unsplash_cloudy_mountain_urabtxT2xPY">https://unsplash.com/fotos/urabtxT2xPY</string>
+    <string name="author_marek_piwnicki">door Marek Piwnicki</string>
+    <string name="wallpaper_unsplash_twilight_mountain_mt9TrXpGQjo">Schemering Berg</string>
+    <string name="url_unsplash_twilight_mountain_mt9TrXpGQjo">https://unsplash.com/fotos/mt9TrXpGQjo</string>
+    <string name="author_ines_alvarez_fdez">door Ines Ahalf-lvarez Fdez</string>
+    <string name="wallpaper_unsplash_jungle_waterfall_ZfdwcbRyxHk">Oerwoud Waterval</string>
+    <string name="url_unsplash_jungle_waterfall_ZfdwcbRyxHk">https://unsplash.com/fotos/ZfdwcbRyxHk</string>
+    <string name="author_benjamin_suter">door Benjamin Suter</string>
+    <string name="wallpaper_unsplash_aurora_lights_CgoRzWX4CDg">Aurora Lichten</string>
+    <string name="url_unsplash_aurora_lights_CgoRzWX4CDg">https://unsplash.com/fotos/CgoRzWX4CDg</string>
+    <string name="author_zetong_li">door Zetong Li</string>
+    <string name="wallpaper_unsplash_warm_jellyfish_NAP14GEjvh8">Warm Kwallen</string>
+    <string name="url_unsplash_warm_jellyfish_NAP14GEjvh8">https://unsplash.com/fotos/NAP14GEjvh8</string>
+    <string name="wallpaper_unsplash_chinese_lantern_SEOhJImTmIA">Chinese Lantaarn</string>
+    <string name="url_unsplash_chinese_lantern_SEOhJImTmIA">https://unsplash.com/fotos/SEOhJImTmIA</string>
+    <string name="author_sixteen_miles_out">door Sixteen Miles Out</string>
+    <string name="wallpaper_unsplash_pastel_plant_BaDjCICkyag">Plant Pastele</string>
+    <string name="url_unsplash_pastel_plant_BaDjCICkyag">https://unsplash.com/fotos/BaDjCICkyag</string>
+    <string name="author_pawel_czerwinski">door Pawel Czerwinski</string>
+    <string name="wallpaper_unsplash_paint_splash_O_KKGafRBMk">Spattende drank</string>
+    <string name="url_unsplash_paint_splash_O_KKGafRBMk">https://unsplash.com/fotos/O_KGafRBMk</string>
+    <string name="category_elementary">Basisschool</string>
+    <string name="author_ashim_dsilva">door Ashim D\'Silva</string>
+    <string name="wallpaper_elementary_ashim_dsilva_1">Ashim D\'Silva</string>
+    <string name="url_elementary_ashim_dsilva_1">https://unsplash.com/fotos/WeYamle9fDM</string>
+    <string name="author_benjamin_voros">door Benjamin Voros</string>
+    <string name="wallpaper_elementary_canazei_granite_ridges_1">Canazei Granite Ridges</string>
+    <string name="url_elementary_canazei_granite_ridges_1">https://unsplash.com/fotos/yrwpJwDNSHE</string>
+    <string name="author_jonas_nilsson_lee">door Jonas Nilsson Lee</string>
+    <string name="wallpaper_elementary_jonas_nilsson_lee_1">Jonas Nilsson Lee</string>
+    <string name="url_elementary_jonas_nilsson_lee_1">https://unsplash.imgix.net/reserve/QGXfT1CkRpmvlwtPpgul_IMG_0558.jpg?q=75&amp;fm=jpg&amp;s=25c25f99c3faba09b92aacf40a9e9de5</string>
+    <string name="author_julia_craice">door Julia Craice</string>
+    <string name="wallpaper_elementary_julia_craice_1">Julia Craice</string>
+    <string name="url_elementary_julia_craice_1">https://unsplash.com/fotos/jCHgHnRH4So</string>
+    <string name="author_leigh_kendell">door Leigh Kendell</string>
+    <string name="wallpaper_elementary_leigh_kendell_581_1">Leigh Kendell 581</string>
+    <string name="url_elementary_leigh_kendell_581_1">https://unsplash.com/fotos/-So60UAgCtU</string>
+</resources>
